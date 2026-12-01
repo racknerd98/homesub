@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 NO 01 - ra"
+        "🇧🇷 BR 01 - ra",
+        "🇧🇷 BR 02 - ra",
+        "🇧🇷 BR 03 - ra",
+        "🇧🇷 BR 04 - ra",
+        "🇧🇷 BR 05 - ra",
+        "🇧🇷 BR 06 - ra"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 NO 01 - ra"
+        "🇧🇷 BR 01 - ra",
+        "🇧🇷 BR 02 - ra",
+        "🇧🇷 BR 03 - ra",
+        "🇧🇷 BR 04 - ra",
+        "🇧🇷 BR 05 - ra",
+        "🇧🇷 BR 06 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

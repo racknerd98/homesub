@@ -6,49 +6,49 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - ra
   type: vless
-  server: 104.18.41.190
+  server: 172.64.155.209
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /vl-53580685
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 02 - ra
   type: vless
-  server: vpn.parsvisit.org
-  port: 2087
-  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  server: 104.18.32.47
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vpn.parsvisit.org
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: vpn.parsvisit.org
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 03 - ra
   type: vless
-  server: 172.66.40.229
-  port: 8443
-  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  server: 188.114.98.0
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: highspeed.sahanwickramasinghe.com
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: highspeed.sahanwickramasinghe.com
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 04 - ra
   type: vless
-  server: 172.64.190.13
+  server: 104.16.10.72
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -62,64 +62,18 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - ra
   type: vless
-  server: 104.21.219.160
+  server: 104.18.32.47
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - ra
-  type: vmess
-  server: tobago-companion-toolbox-hansen.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tobago-companion-toolbox-hansen.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: tobago-companion-toolbox-hansen.trycloudflare.com
-- name: 🌐 其他地区 (Other) 07 - ra
-  type: vless
-  server: 104.24.225.89
-  port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
-  network: ws
-  ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
-    headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
-- name: 🌐 其他地区 (Other) 08 - ra
-  type: vmess
-  server: cf.0sm.com
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: sinavm2.soft10.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -130,9 +84,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - ra
   - 🌐 其他地区 (Other) 04 - ra
   - 🌐 其他地区 (Other) 05 - ra
-  - 🌐 其他地区 (Other) 06 - ra
-  - 🌐 其他地区 (Other) 07 - ra
-  - 🌐 其他地区 (Other) 08 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -143,8 +94,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - ra
   - 🌐 其他地区 (Other) 04 - ra
   - 🌐 其他地区 (Other) 05 - ra
-  - 🌐 其他地区 (Other) 06 - ra
-  - 🌐 其他地区 (Other) 07 - ra
-  - 🌐 其他地区 (Other) 08 - ra
 rules:
 - MATCH,PROXIES

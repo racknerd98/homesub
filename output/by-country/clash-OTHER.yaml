@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - ra
   type: vless
-  server: 172.64.190.13
+  server: 104.24.31.89
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,49 +20,51 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - ra
   type: vless
-  server: 172.66.44.211
+  server: 104.21.71.249
   port: 443
-  uuid: 92bc7ca2-cc42-4894-aea9-a0c3907b2dd6
+  uuid: 419032d7-2247-49c9-85c8-cc454b7c11d6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: audit-opt-roommate-trademarks.trycloudflare.com
+  servername: tiffany-capability-very-apartments.trycloudflare.com
   network: ws
   ws-opts:
-    path: /vl-92bc7ca2
+    path: /vl-419032d7
     headers:
-      Host: audit-opt-roommate-trademarks.trycloudflare.com
+      Host: tiffany-capability-very-apartments.trycloudflare.com
 - name: 🌐 其他地区 (Other) 03 - ra
-  type: vless
-  server: 104.16.111.202
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 04 - ra
   type: vless
-  server: 172.64.190.13
+  server: 104.18.32.47
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: jp3.yohototo.top
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 05 - ra
   type: vless
-  server: 162.159.254.3
+  server: 104.21.219.160
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -76,7 +78,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 06 - ra
   type: vless
-  server: 104.16.10.2
+  server: 104.21.219.160
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -85,7 +87,7 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
+    path: /tyxyws
     headers:
       Host: jp3.yohototo.top
 proxy-groups:

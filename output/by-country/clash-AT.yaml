@@ -76,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 08 - ra
   type: vmess
   server: 154.47.19.225
@@ -87,7 +87,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 154.47.19.225
 - name: 🇦🇹 AT 09 - ra
   type: vmess
   server: 154.47.19.225
@@ -98,7 +98,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 10 - ra
   type: ss
   server: 82.110.60.9

@@ -6,49 +6,39 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - ra
   type: ss
-  server: 23.166.88.127
+  server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - ra
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇨🇭 CH 03 - ra
-  type: ss
-  server: leviko-ch5435.shopingggg.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 04 - ra
   type: ss
   server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 05 - ra
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+- name: 🇨🇭 CH 03 - ra
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: firefox
+- name: 🇨🇭 CH 04 - ra
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 05 - ra
+  type: ss
+  server: leviko-ch3741.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 06 - ra
   type: ss
   server: 208.69.78.133
@@ -58,52 +48,26 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 07 - ra
   type: ss
-  server: 79.127.184.75
+  server: 186.190.215.251
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 08 - ra
   type: ss
-  server: 186.190.215.251
+  server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 09 - ra
   type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 10 - ra
-  type: ss
   server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 11 - ra
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇨🇭 CH 12 - ra
-  type: ss
-  server: 23.166.88.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 13 - ra
+- name: 🇨🇭 CH 10 - ra
   type: vmess
   server: 186.190.215.4
   port: 1270
@@ -113,8 +77,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 CH 14 - ra
+  servername: None
+- name: 🇨🇭 CH 11 - ra
+  type: ss
+  server: 186.190.215.251
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 12 - ra
   type: vmess
   server: 186.190.215.4
   port: 1270
@@ -142,8 +113,6 @@ proxy-groups:
   - 🇨🇭 CH 10 - ra
   - 🇨🇭 CH 11 - ra
   - 🇨🇭 CH 12 - ra
-  - 🇨🇭 CH 13 - ra
-  - 🇨🇭 CH 14 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -161,7 +130,5 @@ proxy-groups:
   - 🇨🇭 CH 10 - ra
   - 🇨🇭 CH 11 - ra
   - 🇨🇭 CH 12 - ra
-  - 🇨🇭 CH 13 - ra
-  - 🇨🇭 CH 14 - ra
 rules:
 - MATCH,PROXIES

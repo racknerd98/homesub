@@ -7,7 +7,10 @@
       "outbounds": [
         "auto",
         "🇧🇷 BR 01 - ra",
-        "🇧🇷 BR 02 - ra"
+        "🇧🇷 BR 02 - ra",
+        "🇧🇷 BR 03 - ra",
+        "🇧🇷 BR 04 - ra",
+        "🇧🇷 BR 05 - ra"
       ]
     },
     {
@@ -15,7 +18,10 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇷 BR 01 - ra",
-        "🇧🇷 BR 02 - ra"
+        "🇧🇷 BR 02 - ra",
+        "🇧🇷 BR 03 - ra",
+        "🇧🇷 BR 04 - ra",
+        "🇧🇷 BR 05 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

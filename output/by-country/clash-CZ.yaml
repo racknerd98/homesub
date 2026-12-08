@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 ID 01 - ra
+- name: 🇨🇿 CZ 01 - ra
   type: vless
-  server: kozel.cc.cd
-  port: 443
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kozel.cc.cd
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317fp=chromefp=chrome
-    headers:
-      Host: kozel.cc.cd
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+  servername: www.speedtest.net
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 ID 01 - ra
+  - 🇨🇿 CZ 01 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 ID 01 - ra
+  - 🇨🇿 CZ 01 - ra
 rules:
 - MATCH,PROXIES

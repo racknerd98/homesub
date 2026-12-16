@@ -6,6 +6,37 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - ra
   type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.6
+- name: 🇵🇱 PL 02 - ra
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 03 - ra
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 04 - ra
+  type: vmess
   server: 178.95.224.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,31 +46,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇱 PL 02 - ra
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03 - ra
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 04 - ra
-  type: ss
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-  udp: true
 - name: 🇵🇱 PL 05 - ra
   type: vmess
   server: 178.95.224.6
@@ -50,11 +56,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.95.224.6
 - name: 🇵🇱 PL 06 - ra
   type: vmess
-  server: 178.95.224.6
-  port: 11371
+  server: 178.95.224.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -64,9 +70,9 @@ proxies:
   servername: ''
 - name: 🇵🇱 PL 07 - ra
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.1
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
@@ -81,6 +87,35 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 09 - ra
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 10 - ra
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 11 - ra
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 12 - ra
   type: vmess
   server: 178.95.224.8
   port: 1270
@@ -90,33 +125,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 10 - ra
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 11 - ra
-  type: vmess
-  server: 31.77.75.78.sslip.io
-  port: 2096
-  uuid: 55eb34d8-5d1a-4417-9ef8-93d7afdbf721
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ''
-- name: 🇵🇱 PL 12 - ra
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 13 - ra
   type: vless
   server: 144.31.171.20
   port: 443
@@ -125,6 +135,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 14 - ra
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 15 - ra
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 16 - ra
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 17 - ra
+  type: ss
+  server: 31.77.75.78.sslip.io
+  port: 8388
+  cipher: 2022-blake3-aes-256-gcm
+  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -142,6 +188,11 @@ proxy-groups:
   - 🇵🇱 PL 10 - ra
   - 🇵🇱 PL 11 - ra
   - 🇵🇱 PL 12 - ra
+  - 🇵🇱 PL 13 - ra
+  - 🇵🇱 PL 14 - ra
+  - 🇵🇱 PL 15 - ra
+  - 🇵🇱 PL 16 - ra
+  - 🇵🇱 PL 17 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -159,5 +210,10 @@ proxy-groups:
   - 🇵🇱 PL 10 - ra
   - 🇵🇱 PL 11 - ra
   - 🇵🇱 PL 12 - ra
+  - 🇵🇱 PL 13 - ra
+  - 🇵🇱 PL 14 - ra
+  - 🇵🇱 PL 15 - ra
+  - 🇵🇱 PL 16 - ra
+  - 🇵🇱 PL 17 - ra
 rules:
 - MATCH,PROXIES

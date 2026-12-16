@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 NP 01 - ra"
+        "🇳🇵 NP 01 - ra",
+        "🇳🇵 NP 02 - ra",
+        "🇳🇵 NP 03 - ra",
+        "🇳🇵 NP 04 - ra",
+        "🇳🇵 NP 05 - ra",
+        "🇳🇵 NP 06 - ra",
+        "🇳🇵 NP 07 - ra",
+        "🇳🇵 NP 08 - ra",
+        "🇳🇵 NP 09 - ra"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 NP 01 - ra"
+        "🇳🇵 NP 01 - ra",
+        "🇳🇵 NP 02 - ra",
+        "🇳🇵 NP 03 - ra",
+        "🇳🇵 NP 04 - ra",
+        "🇳🇵 NP 05 - ra",
+        "🇳🇵 NP 06 - ra",
+        "🇳🇵 NP 07 - ra",
+        "🇳🇵 NP 08 - ra",
+        "🇳🇵 NP 09 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

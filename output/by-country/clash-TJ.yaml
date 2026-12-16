@@ -14,8 +14,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 186.241.190.8
 - name: 🇹🇯 TJ 02 - ra
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 03 - ra
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.241.190.8
+- name: 🇹🇯 TJ 04 - ra
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 05 - ra
   type: vmess
   server: 186.241.190.8
   port: 1270
@@ -33,6 +66,9 @@ proxy-groups:
   - AUTO
   - 🇹🇯 TJ 01 - ra
   - 🇹🇯 TJ 02 - ra
+  - 🇹🇯 TJ 03 - ra
+  - 🇹🇯 TJ 04 - ra
+  - 🇹🇯 TJ 05 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +76,8 @@ proxy-groups:
   proxies:
   - 🇹🇯 TJ 01 - ra
   - 🇹🇯 TJ 02 - ra
+  - 🇹🇯 TJ 03 - ra
+  - 🇹🇯 TJ 04 - ra
+  - 🇹🇯 TJ 05 - ra
 rules:
 - MATCH,PROXIES

@@ -6,34 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - ra",
-        "🇱🇻 LV 02 - ra",
-        "🇱🇻 LV 03 - ra",
-        "🇱🇻 LV 04 - ra",
-        "🇱🇻 LV 05 - ra",
-        "🇱🇻 LV 06 - ra",
-        "🇱🇻 LV 07 - ra",
-        "🇱🇻 LV 08 - ra",
-        "🇱🇻 LV 09 - ra",
-        "🇱🇻 LV 10 - ra",
-        "🇱🇻 LV 11 - ra"
+        "🇱🇻 LV 01 - ra"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - ra",
-        "🇱🇻 LV 02 - ra",
-        "🇱🇻 LV 03 - ra",
-        "🇱🇻 LV 04 - ra",
-        "🇱🇻 LV 05 - ra",
-        "🇱🇻 LV 06 - ra",
-        "🇱🇻 LV 07 - ra",
-        "🇱🇻 LV 08 - ra",
-        "🇱🇻 LV 09 - ra",
-        "🇱🇻 LV 10 - ra",
-        "🇱🇻 LV 11 - ra"
+        "🇱🇻 LV 01 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -58,8 +58,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06 - ra
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇩 ID 07 - ra
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 08 - ra
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 09 - ra
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -81,6 +114,9 @@ proxy-groups:
   - 🇮🇩 ID 04 - ra
   - 🇮🇩 ID 05 - ra
   - 🇮🇩 ID 06 - ra
+  - 🇮🇩 ID 07 - ra
+  - 🇮🇩 ID 08 - ra
+  - 🇮🇩 ID 09 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +128,8 @@ proxy-groups:
   - 🇮🇩 ID 04 - ra
   - 🇮🇩 ID 05 - ra
   - 🇮🇩 ID 06 - ra
+  - 🇮🇩 ID 07 - ra
+  - 🇮🇩 ID 08 - ra
+  - 🇮🇩 ID 09 - ra
 rules:
 - MATCH,PROXIES

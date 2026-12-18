@@ -13,8 +13,30 @@ proxies:
   udp: true
 - name: 🇵🇹 PT 02 - ra
   type: vmess
-  server: 185.222.203.8
-  port: 1270
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇹 PT 03 - ra
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 04 - ra
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -29,6 +51,8 @@ proxy-groups:
   - AUTO
   - 🇵🇹 PT 01 - ra
   - 🇵🇹 PT 02 - ra
+  - 🇵🇹 PT 03 - ra
+  - 🇵🇹 PT 04 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +60,7 @@ proxy-groups:
   proxies:
   - 🇵🇹 PT 01 - ra
   - 🇵🇹 PT 02 - ra
+  - 🇵🇹 PT 03 - ra
+  - 🇵🇹 PT 04 - ra
 rules:
 - MATCH,PROXIES

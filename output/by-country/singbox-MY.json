@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 MY 01 - ra"
+        "🇲🇾 MY 01 - ra",
+        "🇲🇾 MY 02 - ra",
+        "🇲🇾 MY 03 - ra",
+        "🇲🇾 MY 04 - ra",
+        "🇲🇾 MY 05 - ra"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 MY 01 - ra"
+        "🇲🇾 MY 01 - ra",
+        "🇲🇾 MY 02 - ra",
+        "🇲🇾 MY 03 - ra",
+        "🇲🇾 MY 04 - ra",
+        "🇲🇾 MY 05 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

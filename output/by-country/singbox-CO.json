@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - ra"
+        "🇨🇴 CO 01 - ra",
+        "🇨🇴 CO 02 - ra",
+        "🇨🇴 CO 03 - ra"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - ra"
+        "🇨🇴 CO 01 - ra",
+        "🇨🇴 CO 02 - ra",
+        "🇨🇴 CO 03 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

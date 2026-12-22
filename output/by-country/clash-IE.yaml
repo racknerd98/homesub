@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - ra
   type: vmess
-  server: 149.34.243.244
+  server: 151.245.149.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.245.149.17
 - name: 🇮🇪 IE 02 - ra
   type: vmess
   server: 151.245.149.15
@@ -26,6 +26,57 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇮🇪 IE 03 - ra
+  type: vmess
+  server: 151.245.149.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.8
+- name: 🇮🇪 IE 04 - ra
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 05 - ra
+  type: vmess
+  server: 151.245.149.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇪 IE 06 - ra
+  type: vmess
+  server: 149.34.243.244
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 149.34.243.244
+- name: 🇮🇪 IE 07 - ra
+  type: vmess
+  server: 151.245.149.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +84,11 @@ proxy-groups:
   - AUTO
   - 🇮🇪 IE 01 - ra
   - 🇮🇪 IE 02 - ra
+  - 🇮🇪 IE 03 - ra
+  - 🇮🇪 IE 04 - ra
+  - 🇮🇪 IE 05 - ra
+  - 🇮🇪 IE 06 - ra
+  - 🇮🇪 IE 07 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +96,10 @@ proxy-groups:
   proxies:
   - 🇮🇪 IE 01 - ra
   - 🇮🇪 IE 02 - ra
+  - 🇮🇪 IE 03 - ra
+  - 🇮🇪 IE 04 - ra
+  - 🇮🇪 IE 05 - ra
+  - 🇮🇪 IE 06 - ra
+  - 🇮🇪 IE 07 - ra
 rules:
 - MATCH,PROXIES

@@ -7,7 +7,12 @@
       "outbounds": [
         "auto",
         "🇮🇪 IE 01 - ra",
-        "🇮🇪 IE 02 - ra"
+        "🇮🇪 IE 02 - ra",
+        "🇮🇪 IE 03 - ra",
+        "🇮🇪 IE 04 - ra",
+        "🇮🇪 IE 05 - ra",
+        "🇮🇪 IE 06 - ra",
+        "🇮🇪 IE 07 - ra"
       ]
     },
     {
@@ -15,7 +20,12 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇪 IE 01 - ra",
-        "🇮🇪 IE 02 - ra"
+        "🇮🇪 IE 02 - ra",
+        "🇮🇪 IE 03 - ra",
+        "🇮🇪 IE 04 - ra",
+        "🇮🇪 IE 05 - ra",
+        "🇮🇪 IE 06 - ra",
+        "🇮🇪 IE 07 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

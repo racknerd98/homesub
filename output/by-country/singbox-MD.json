@@ -7,7 +7,10 @@
       "outbounds": [
         "auto",
         "🇲🇩 MD 01 - ra",
-        "🇲🇩 MD 02 - ra"
+        "🇲🇩 MD 02 - ra",
+        "🇲🇩 MD 03 - ra",
+        "🇲🇩 MD 04 - ra",
+        "🇲🇩 MD 05 - ra"
       ]
     },
     {
@@ -15,7 +18,10 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇩 MD 01 - ra",
-        "🇲🇩 MD 02 - ra"
+        "🇲🇩 MD 02 - ra",
+        "🇲🇩 MD 03 - ra",
+        "🇲🇩 MD 04 - ra",
+        "🇲🇩 MD 05 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },

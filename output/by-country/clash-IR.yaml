@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - ra
-  type: vless
-  server: 194.60.230.149
-  port: 8443
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  type: vmess
+  server: 37.32.43.250
+  port: 2020
+  uuid: 4566938d-e1cd-4d6c-b363-d42b698dba44
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: uk.safebridge.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uk.safebridge.ir
 proxy-groups:
 - name: PROXIES
   type: select

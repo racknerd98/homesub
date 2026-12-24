@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - ra
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.33
 - name: 🇲🇽 MX 02 - ra
   type: vmess
   server: 151.242.20.15
@@ -21,8 +25,66 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.242.20.15
 - name: 🇲🇽 MX 03 - ra
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 04 - ra
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.24
+- name: 🇲🇽 MX 05 - ra
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 06 - ra
+  type: vmess
+  server: 151.242.20.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.8
+- name: 🇲🇽 MX 07 - ra
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 08 - ra
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 09 - ra
   type: vmess
   server: 151.242.20.6
   port: 11371
@@ -33,16 +95,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 04 - ra
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 05 - ra
+- name: 🇲🇽 MX 10 - ra
   type: vmess
-  server: 151.242.20.33
+  server: 151.242.20.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,24 +105,46 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 06 - ra
+  servername: None
+- name: 🇲🇽 MX 11 - ra
   type: ss
-  server: 151.242.20.18
+  server: 151.242.20.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 07 - ra
+- name: 🇲🇽 MX 12 - ra
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 13 - ra
   type: ss
   server: 151.242.20.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 08 - ra
+- name: 🇲🇽 MX 14 - ra
   type: vmess
-  server: 151.242.20.33
+  server: 151.242.20.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 15 - ra
+  type: vmess
+  server: 151.242.20.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -75,8 +152,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 09 - ra
+  servername: ''
+- name: 🇲🇽 MX 16 - ra
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 17 - ra
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 18 - ra
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -86,22 +181,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 10 - ra
+  servername: 151.242.20.8
+- name: 🇲🇽 MX 19 - ra
   type: vmess
-  server: 151.242.20.35
+  server: 151.242.20.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 11 - ra
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -125,6 +209,14 @@ proxy-groups:
   - 🇲🇽 MX 09 - ra
   - 🇲🇽 MX 10 - ra
   - 🇲🇽 MX 11 - ra
+  - 🇲🇽 MX 12 - ra
+  - 🇲🇽 MX 13 - ra
+  - 🇲🇽 MX 14 - ra
+  - 🇲🇽 MX 15 - ra
+  - 🇲🇽 MX 16 - ra
+  - 🇲🇽 MX 17 - ra
+  - 🇲🇽 MX 18 - ra
+  - 🇲🇽 MX 19 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,5 +233,13 @@ proxy-groups:
   - 🇲🇽 MX 09 - ra
   - 🇲🇽 MX 10 - ra
   - 🇲🇽 MX 11 - ra
+  - 🇲🇽 MX 12 - ra
+  - 🇲🇽 MX 13 - ra
+  - 🇲🇽 MX 14 - ra
+  - 🇲🇽 MX 15 - ra
+  - 🇲🇽 MX 16 - ra
+  - 🇲🇽 MX 17 - ra
+  - 🇲🇽 MX 18 - ra
+  - 🇲🇽 MX 19 - ra
 rules:
 - MATCH,PROXIES

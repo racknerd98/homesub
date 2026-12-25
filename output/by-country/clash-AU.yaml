@@ -5,30 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - ra
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 02 - ra
   type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇺 澳大利亚 (Australia) 03 - ra
-  type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -37,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 03 - ra
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 04 - ra
   type: ss
   server: 158.173.18.209
@@ -45,16 +37,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 05 - ra
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 06 - ra
   type: vmess
   server: 158.173.18.208
@@ -76,7 +64,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 08 - ra
   type: vmess
   server: 158.173.18.208
@@ -89,81 +77,30 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 09 - ra
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 10 - ra
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 11 - ra
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.18.94.238
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.208
-- name: 🇦🇺 澳大利亚 (Australia) 12 - ra
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.18.8
-- name: 🇦🇺 澳大利亚 (Australia) 13 - ra
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 14 - ra
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 15 - ra
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 16 - ra
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -179,12 +116,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 08 - ra
   - 🇦🇺 澳大利亚 (Australia) 09 - ra
   - 🇦🇺 澳大利亚 (Australia) 10 - ra
-  - 🇦🇺 澳大利亚 (Australia) 11 - ra
-  - 🇦🇺 澳大利亚 (Australia) 12 - ra
-  - 🇦🇺 澳大利亚 (Australia) 13 - ra
-  - 🇦🇺 澳大利亚 (Australia) 14 - ra
-  - 🇦🇺 澳大利亚 (Australia) 15 - ra
-  - 🇦🇺 澳大利亚 (Australia) 16 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -200,11 +131,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 08 - ra
   - 🇦🇺 澳大利亚 (Australia) 09 - ra
   - 🇦🇺 澳大利亚 (Australia) 10 - ra
-  - 🇦🇺 澳大利亚 (Australia) 11 - ra
-  - 🇦🇺 澳大利亚 (Australia) 12 - ra
-  - 🇦🇺 澳大利亚 (Australia) 13 - ra
-  - 🇦🇺 澳大利亚 (Australia) 14 - ra
-  - 🇦🇺 澳大利亚 (Australia) 15 - ra
-  - 🇦🇺 澳大利亚 (Australia) 16 - ra
 rules:
 - MATCH,PROXIES

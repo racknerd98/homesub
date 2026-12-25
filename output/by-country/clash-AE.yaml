@@ -6,19 +6,98 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - ra
   type: ss
-  server: 151.241.19.36
+  server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 02 - ra
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 03 - ra
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇦🇪 阿联酋 (UAE) 04 - ra
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇦🇪 阿联酋 (UAE) 05 - ra
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇦🇪 阿联酋 (UAE) 06 - ra
   type: ss
-  server: 151.241.19.29
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 03 - ra
+- name: 🇦🇪 阿联酋 (UAE) 07 - ra
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇦🇪 阿联酋 (UAE) 08 - ra
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇦🇪 阿联酋 (UAE) 09 - ra
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇦🇪 阿联酋 (UAE) 10 - ra
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -31,6 +110,57 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 11 - ra
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇦🇪 阿联酋 (UAE) 12 - ra
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇦🇪 阿联酋 (UAE) 13 - ra
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 14 - ra
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 15 - ra
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +169,18 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - ra
   - 🇦🇪 阿联酋 (UAE) 02 - ra
   - 🇦🇪 阿联酋 (UAE) 03 - ra
+  - 🇦🇪 阿联酋 (UAE) 04 - ra
+  - 🇦🇪 阿联酋 (UAE) 05 - ra
+  - 🇦🇪 阿联酋 (UAE) 06 - ra
+  - 🇦🇪 阿联酋 (UAE) 07 - ra
+  - 🇦🇪 阿联酋 (UAE) 08 - ra
+  - 🇦🇪 阿联酋 (UAE) 09 - ra
+  - 🇦🇪 阿联酋 (UAE) 10 - ra
+  - 🇦🇪 阿联酋 (UAE) 11 - ra
+  - 🇦🇪 阿联酋 (UAE) 12 - ra
+  - 🇦🇪 阿联酋 (UAE) 13 - ra
+  - 🇦🇪 阿联酋 (UAE) 14 - ra
+  - 🇦🇪 阿联酋 (UAE) 15 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +189,17 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - ra
   - 🇦🇪 阿联酋 (UAE) 02 - ra
   - 🇦🇪 阿联酋 (UAE) 03 - ra
+  - 🇦🇪 阿联酋 (UAE) 04 - ra
+  - 🇦🇪 阿联酋 (UAE) 05 - ra
+  - 🇦🇪 阿联酋 (UAE) 06 - ra
+  - 🇦🇪 阿联酋 (UAE) 07 - ra
+  - 🇦🇪 阿联酋 (UAE) 08 - ra
+  - 🇦🇪 阿联酋 (UAE) 09 - ra
+  - 🇦🇪 阿联酋 (UAE) 10 - ra
+  - 🇦🇪 阿联酋 (UAE) 11 - ra
+  - 🇦🇪 阿联酋 (UAE) 12 - ra
+  - 🇦🇪 阿联酋 (UAE) 13 - ra
+  - 🇦🇪 阿联酋 (UAE) 14 - ra
+  - 🇦🇪 阿联酋 (UAE) 15 - ra
 rules:
 - MATCH,PROXIES

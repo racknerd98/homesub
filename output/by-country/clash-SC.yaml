@@ -32,18 +32,6 @@ proxies:
     path: /
     headers:
       Host: proxy-1cu.pages.dev
-- name: 🇸🇨 SC 03 - ra
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - ra
   - 🇸🇨 SC 02 - ra
-  - 🇸🇨 SC 03 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -59,6 +46,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - ra
   - 🇸🇨 SC 02 - ra
-  - 🇸🇨 SC 03 - ra
 rules:
 - MATCH,PROXIES

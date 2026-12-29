@@ -6,19 +6,54 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - ra
   type: vless
-  server: cdn.dobrotogether.fun
+  server: 172.66.157.141
+  port: 2083
+  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  network: ws
+  ws-opts:
+    path: /c216a10ece89acba
+    headers:
+      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 02 - ra
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 03 - ra
+  type: vless
+  server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
+  servername: cdn.playremote.stream
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 02 - ra
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 04 - ra
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: eac64826-e281-49c2-88bf-cd0078675b09
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.cexewob845.workers.dev
+  network: ws
+  ws-opts:
+    path: /Nu2VsE5wrioADb0C
+    headers:
+      Host: worker3.cexewob845.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 05 - ra
   type: vless
   server: 91.215.42.128
   port: 443
@@ -32,20 +67,38 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 03 - ra
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 06 - ra
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 04 - ra
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 07 - ra
   type: ss
   server: 136.176.124.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 08 - ra
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +108,10 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - ra
   - 🇷🇺 俄罗斯 (Russia) 03 - ra
   - 🇷🇺 俄罗斯 (Russia) 04 - ra
+  - 🇷🇺 俄罗斯 (Russia) 05 - ra
+  - 🇷🇺 俄罗斯 (Russia) 06 - ra
+  - 🇷🇺 俄罗斯 (Russia) 07 - ra
+  - 🇷🇺 俄罗斯 (Russia) 08 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +121,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - ra
   - 🇷🇺 俄罗斯 (Russia) 03 - ra
   - 🇷🇺 俄罗斯 (Russia) 04 - ra
+  - 🇷🇺 俄罗斯 (Russia) 05 - ra
+  - 🇷🇺 俄罗斯 (Russia) 06 - ra
+  - 🇷🇺 俄罗斯 (Russia) 07 - ra
+  - 🇷🇺 俄罗斯 (Russia) 08 - ra
 rules:
 - MATCH,PROXIES

@@ -6,26 +6,12 @@ log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - ra
   type: ss
-  server: 169.150.248.97
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇱 IL 02 - ra
-  type: ss
   server: 79.176.255.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇱 IL 03 - ra
-  type: ss
-  server: 79.176.255.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇱 IL 04 - ra
+- name: 🇮🇱 IL 02 - ra
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -36,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
+- name: 🇮🇱 IL 03 - ra
+  type: ss
+  server: 79.176.255.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +37,6 @@ proxy-groups:
   - 🇮🇱 IL 01 - ra
   - 🇮🇱 IL 02 - ra
   - 🇮🇱 IL 03 - ra
-  - 🇮🇱 IL 04 - ra
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,6 +45,5 @@ proxy-groups:
   - 🇮🇱 IL 01 - ra
   - 🇮🇱 IL 02 - ra
   - 🇮🇱 IL 03 - ra
-  - 🇮🇱 IL 04 - ra
 rules:
 - MATCH,PROXIES

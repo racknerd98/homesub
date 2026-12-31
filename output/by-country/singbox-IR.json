@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇲 AM 01 - ra"
+        "🇮🇷 IR 01 - ra",
+        "🇮🇷 IR 02 - ra",
+        "🇮🇷 IR 03 - ra",
+        "🇮🇷 IR 04 - ra",
+        "🇮🇷 IR 05 - ra"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇲 AM 01 - ra"
+        "🇮🇷 IR 01 - ra",
+        "🇮🇷 IR 02 - ra",
+        "🇮🇷 IR 03 - ra",
+        "🇮🇷 IR 04 - ra",
+        "🇮🇷 IR 05 - ra"
       ],
       "url": "https://www.google.com/generate_204"
     },
